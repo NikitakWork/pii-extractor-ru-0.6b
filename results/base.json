@@ -1,0 +1,64 @@
+{
+ "gguf": "base_ru_q8.gguf",
+ "metrics": {
+  "val_heldout": {
+   "n": 500,
+   "valid_json": 0.0,
+   "field_f1": 0.0716,
+   "precision": 0.0461,
+   "recall": 0.1605,
+   "exact_match": 0.002
+  },
+  "ALL": {
+   "n": 800,
+   "valid_json": 0.0,
+   "field_f1": 0.0694,
+   "precision": 0.0446,
+   "recall": 0.1564,
+   "exact_match": 0.0013
+  },
+  "ood_context_variations": {
+   "n": 300,
+   "valid_json": 0.0,
+   "field_f1": 0.0657,
+   "precision": 0.0421,
+   "recall": 0.1493,
+   "exact_match": 0.0
+  }
+ },
+ "wall_s": 466.9,
+ "gen_tok_per_s_mean": 88.5,
+ "mean_latency_s": 2.33,
+ "samples": [
+  {
+   "src": "val_heldout",
+   "pred": "```json\n{\n  \"APARTMENT\": [\n    \"Глеб Филимонович Фомин, дата рождения 1985-07-21, место рождения — г. с. Асбест.\",\n    \"Прописан по адресу: 487117, Россия, г. д. Чусовой, ул. Угольная, д. 210 стр. 1, кв. 155 (улица ш. Дружба).\"\n  ],\n  \"BIRTH_PLACE\": [\n    \"г. с. Асбест.\"\n  ],\n  \"CITY\": [\n    \"г. д. Чусовой\"\n  ],\n  \"COUNTRY\": [\n    \"Россия\"\n  ],\n  \"DISTRICT\": [\n    \"ул. Угольная, д. 210 стр. 1, кв. 155 (улица ш. Дружба).\"\n  ],\n  \"FULL_NAME\": [\n    \"Глеб Филимонович Фомин\"\n  ],\n  \"PHONE\": [\n    \"ул. Угольная, д. 210 стр. 1, кв. 155 (улица ш. Дружба).\"\n  ],\n  \"EMAIL\": [\n    \"ул. Угольная, д. 210 ",
+   "gold": "{\"FULL_NAME\":[\"Глеб Филимонович Фомин\"],\"DATE_OF_BIRTH\":[\"1985-07-21\"],\"BIRTH_PLACE\":[\"г. с. Асбест\"],\"POSTCODE\":[\"487117\"],\"ADDRESS\":[\"487117, Россия, г. д. Чусовой, ул. Угольная, д. 210 стр. 1, кв. 155\"],\"COUNTRY\":[\"Россия\"],\"CITY\":[\"д. Чусовой\"],\"STREET\":[\"ул. Угольная\",\"ш. Дружба\"],\"HOUSE\":[\"210 стр. 1\"],\"APARTMENT\":[\"155\"],\"PASSPORT\":[\"3825290671\"],\"DEPARTMENT_CODE\":[\"908-497\"]}"
+  },
+  {
+   "src": "val_heldout",
+   "pred": "```json\n{\n  \"APARTMENT\": [\n    \"ИНН 9407 7208 2600\",\n    \"Гражданство Бразилия\"\n  ],\n  \"BIRTH_PLACE\": [\n    \"Нерчинск\"\n  ],\n  \"FULL_NAME\": [],\n  \"CITY\": [\n    \"Нерчинск\"\n  ],\n  \"COUNTRY\": [\n    \"Бразилия\"\n  ],\n  \"PHONE\": [],\n  \"EMAIL\": [],\n  \"INN\": [\n    \"9407 7208 2600\"\n  ],\n  \"PASSPORT\": [\n    \"Паспорт_ISSUER\",\n    \"Паспорт_ISSUE_DATE\"\n  ],\n  \"CITIZENSHIP\": [\n    \"Бразилия\"\n  ],\n  \"DISTRICT\": [],\n  \"REGION\": [],\n  \"STREET\": [\n    \"пр. Почтовый, д. 88 стр. 1, кв. 459\"\n  ],\n  \"POSTCODE\": [],\n  \"CARDHOLDER_NAME\": [],\n  \"CARD_NUMBER\": [],\n  \"DATE_OF_BIRTH\": [],\n  \"DEPARTMENT_CODE\": [],\n  \"CITY\":",
+   "gold": "{\"INN\":[\"9407 7208 2600\"],\"CITIZENSHIP\":[\"Бразилия\"],\"STREET\":[\"пр. Почтовый\"],\"ADDRESS\":[\"пр. Почтовый, д. 88 стр. 1, кв. 459\"],\"HOUSE\":[\"88 стр. 1\"],\"APARTMENT\":[\"459\"],\"CITY\":[\"клх Нерчинск\"]}"
+  },
+  {
+   "src": "val_heldout",
+   "pred": "```json\n{\n  \"APARTMENT\": [\n    \"пин от карточки — 6405\"\n  ],\n  \"BIRTH_PLACE\": [],\n  \"CARDHOLDER_NAME\": [],\n  \"CARD_NUMBER\": [],\n  \"CITIZENSHIP\": [],\n  \"CITY\": [],\n  \"COUNTRY\": [],\n  \"CVV\": [],\n  \"DATE_OF_BIRTH\": [],\n  \"DEPARTMENT_CODE\": [],\n  \"DISTRICT\": [],\n  \"DRIVER_LICENSE\": [],\n  \"EMAIL\": [],\n  \"FULL_NAME\": [],\n  \"HOUSE\": [],\n  \"INN\": [],\n  \"PASSPORT\": [],\n  \"PASSPORT_ISSUER\": [],\n  \"PASSPORT_ISSUE_DATE\": [],\n  \"PHONE\": [],\n  \"PIN\": [],\n  \"POSTCODE\": [],\n  \"REGION\": [],\n  \"STREET\": []\n}\n```",
+   "gold": "{\"PIN\":[\"6405\",\"2476\"]}"
+  },
+  {
+   "src": "val_heldout",
+   "pred": "```json\n{\n  \"APARTMENT\": [],\n  \"BIRTH_PLACE\": [],\n  \"CARDHOLDER_NAME\": [],\n  \"CARD_NUMBER\": [],\n  \"CITIZENSHIP\": [],\n  \"CITY\": [],\n  \"COUNTRY\": [],\n  \"CVV\": [],\n  \"DATE_OF_BIRTH\": [],\n  \"DEPARTMENT_CODE\": [],\n  \"DISTRICT\": [],\n  \"DRIVER_LICENSE\": [],\n  \"EMAIL\": [],\n  \"FULL_NAME\": [],\n  \"HOUSE\": [],\n  \"INN\": [],\n  \"PASSPORT\": [],\n  \"PASSPORT_ISSUER\": [],\n  \"PASSPORT_ISSUE_DATE\": [],\n  \"PHONE\": [],\n  \"PIN\": [],\n  \"POSTCODE\": [],\n  \"REGION\": [],\n  \"STREET\": []\n}\n```",
+   "gold": "{}"
+  },
+  {
+   "src": "val_heldout",
+   "pred": "```json\n[\n  {\n    \"type\": \"FULL_NAME\",\n    \"value\": [\"Клиент\"]\n  },\n  {\n    \"type\": \"PHONE\",\n    \"value\": [\"1295\"]\n  },\n  {\n    \"type\": \"PASSPORT\",\n    \"value\": [\"PIN: 1295\"]\n  }\n]\n```",
+   "gold": "{\"CITY\":[\"Тула\"],\"ADDRESS\":[\"Тула; тульская область; шоссе Победы; д. 111 корп. 3\"],\"REGION\":[\"тульская область\"],\"STREET\":[\"шоссе Победы\"],\"HOUSE\":[\"111 корп. 3\"],\"CVV\":[\"360\"],\"PIN\":[\"1295\"]}"
+  },
+  {
+   "src": "val_heldout",
+   "pred": "```json\n{\n  \"APARTMENT\": [],\n  \"BIRTH_PLACE\": [],\n  \"CARDHOLDER_NAME\": [],\n  \"CARD_NUMBER\": [],\n  \"CITIZENSHIP\": [],\n  \"CITY\": [],\n  \"COUNTRY\": [],\n  \"CVV\": [],\n  \"DATE_OF_BIRTH\": [],\n  \"DEPARTMENT_CODE\": [],\n  \"DISTRICT\": [],\n  \"DRIVER_LICENSE\": [],\n  \"EMAIL\": [\"user50805cc4a342@example.invalid\"],\n  \"FULL_NAME\": [],\n  \"HOUSE\": [],\n  \"INN\": [],\n  \"PASSPORT\": [],\n  \"PASSPORT_ISSUER\": [\"user50805cc4a342@example.invalid\"],\n  \"PASSPORT_ISSUE_DATE\": [],\n  \"PHONE\": [\"80007921100\"],\n  \"PIN\": [],\n  \"POSTCODE\": [],\n  \"REGION\": [],\n  \"STREET\": []\n}\n```",
+   "gold": "{\"EMAIL\":[\"user50805cc4a342@example.invalid\"],\"PHONE\":[\"80007921100\"]}"
+  }
+ ]
+}

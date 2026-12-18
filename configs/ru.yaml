@@ -1,0 +1,27 @@
+model: Qwen/Qwen3-0.6B
+train: true
+data: data_regen/ru
+fine_tune_type: lora
+num_layers: 28
+batch_size: 4
+grad_accumulation_steps: 2
+iters: 1000
+learning_rate: 1.0e-4
+lr_schedule:
+  name: cosine_decay
+  warmup: 50
+  warmup_init: 1.0e-6
+  arguments: [1.0e-4, 1000, 1.0e-5]
+lora_parameters:
+  rank: 16
+  scale: 20.0
+  dropout: 0.0
+mask_prompt: true
+grad_checkpoint: true
+max_seq_length: 640
+steps_per_report: 10
+steps_per_eval: 100
+val_batches: 25
+save_every: 100
+adapter_path: runs/ru
+seed: 42

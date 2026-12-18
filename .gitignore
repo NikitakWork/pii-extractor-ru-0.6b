@@ -1,0 +1,7 @@
+data_regen/
+models/
+runs/
+.venv*/
+__pycache__/
+*.gguf
+*.log
